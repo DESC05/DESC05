@@ -45,6 +45,8 @@
 
 ### 🌐 Landing pages
 
+<sub>Proyectos personales que uso para mostrar la calidad de las páginas que hago.</sub>
+
 <table>
   <tr>
     <td width="50%" valign="top">
