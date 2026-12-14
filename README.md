@@ -50,15 +50,59 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://desc05.github.io/fermon/"><img src="assets/fermon.png" alt="Landing de Fermon Group" width="100%" /></a><br/>
-      <b><a href="https://desc05.github.io/fermon/">Fermon Group</a></b><br/>
-      <sub>Constructora e inversora de vivienda en Ecuador. <a href="https://github.com/DESC05/fermon">Código</a></sub>
+      <img src="videos/fermon.webp" alt="Recorrido de la landing de Fermon Group" width="100%" /><br/>
+      <b>Fermon Group</b><br/>
+      <sub>Constructora de vivienda: la obra contada por etapas con scroll.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://desc05.github.io/vision-comunitaria/"><img src="assets/vision-comunitaria.png" alt="Landing de Óptica Visión Comunitaria" width="100%" /></a><br/>
-      <b><a href="https://desc05.github.io/vision-comunitaria/">Óptica Visión Comunitaria</a></b><br/>
-      <sub>Óptica con pantalla de carga animada y recorrido con scroll (demo). <a href="https://github.com/DESC05/vision-comunitaria">Código</a></sub>
+      <img src="videos/vision-comunitaria.webp" alt="Recorrido de la landing de Óptica Visión Comunitaria en celular" width="100%" /><br/>
+      <b>Óptica Visión Comunitaria</b><br/>
+      <sub>Óptica: versión para celular con comparador de lunas.</sub>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="videos/keepfit.webp" alt="Recorrido de la landing de KeepFit" width="100%" /><br/>
+      <b>KeepFit</b><br/>
+      <sub>Suplementos deportivos con pedidos por WhatsApp.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="videos/nextphone.webp" alt="Recorrido de la landing de NextPhone" width="100%" /><br/>
+      <b>NextPhone</b><br/>
+      <sub>Tienda de celulares importados.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="videos/grupo-alcivar.webp" alt="Recorrido de la landing de Grupo Alcivar" width="100%" /><br/>
+      <b>Grupo Alcivar</b><br/>
+      <sub>Ferretería con catálogo por pasillos.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="videos/vega-vegas.webp" alt="Recorrido de la landing de Tecnicentro Vega &amp; Vegas" width="100%" /><br/>
+      <b>Tecnicentro Vega &amp; Vegas</b><br/>
+      <sub>Taller mecánico con simulador de alineación.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="videos/fabricam-jt.webp" alt="Recorrido de la landing de FabricamJT" width="100%" /><br/>
+      <b>FabricamJT</b><br/>
+      <sub>Fábrica de muebles con muestrario de telas.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="videos/heladeria.webp" alt="Recorrido de la landing de una heladería de rollitos" width="100%" /><br/>
+      <b>Heladería de rollitos</b><br/>
+      <sub>Carta con armado de pedido por WhatsApp.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="videos/ariana-avelino.webp" alt="Recorrido de la landing de una consulta de neuropsicología" width="100%" /><br/>
+      <b>Consulta de neuropsicología</b><br/>
+      <sub>Sitio profesional con agenda de citas.</sub>
+    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
