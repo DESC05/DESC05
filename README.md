@@ -43,6 +43,38 @@
 
 <br/>
 
+### 🌐 Landing pages
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://desc05.github.io/fermon/"><img src="assets/fermon.png" alt="Landing de Fermon Group" width="100%" /></a><br/>
+      <b><a href="https://desc05.github.io/fermon/">Fermon Group</a></b><br/>
+      <sub>Constructora e inversora de vivienda en Ecuador. <a href="https://github.com/DESC05/fermon">Código</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://desc05.github.io/vision-comunitaria/"><img src="assets/vision-comunitaria.png" alt="Landing de Óptica Visión Comunitaria" width="100%" /></a><br/>
+      <b><a href="https://desc05.github.io/vision-comunitaria/">Óptica Visión Comunitaria</a></b><br/>
+      <sub>Óptica con pantalla de carga animada y recorrido con scroll (demo). <a href="https://github.com/DESC05/vision-comunitaria">Código</a></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### 🎓 Certificados
+
+| Curso | Institución | Fecha |
+|---|---|---|
+| [Automatízalo TODO con n8n](certificados/edteam-n8n.png) | EDteam | Oct 2025 |
+| [Docker desde cero](certificados/edteam-docker.png) | EDteam | Jun 2023 |
+| [Kubernetes desde cero](certificados/edteam-kubernetes.png) | EDteam | Jul 2023 |
+| [Fundamentos de ciberseguridad](certificados/edteam-ciberseguridad.png) | EDteam | Nov 2022 |
+| [Python desde cero](certificados/edteam-python.png) | EDteam | Nov 2022 |
+| [Programación, Data Science y Front End (124 h)](certificados/alura-latam.pdf) | Alura Latam | 2022 - 2025 |
+
+<br/>
+
 ### 🛠️ Herramientas
 
 <p>
