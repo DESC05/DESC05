@@ -47,64 +47,50 @@
 
 <sub>Proyectos personales que uso para mostrar la calidad de las páginas que hago.</sub>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="videos/fermon.webp" alt="Recorrido de la landing de Fermon Group" width="100%" /><br/>
-      <b>Fermon Group</b><br/>
-      <sub>Constructora de vivienda: la obra contada por etapas con scroll.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="videos/vision-comunitaria.webp" alt="Recorrido de la landing de Óptica Visión Comunitaria en celular" width="100%" /><br/>
-      <b>Óptica Visión Comunitaria</b><br/>
-      <sub>Óptica: versión para celular con comparador de lunas.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="videos/keepfit.webp" alt="Recorrido de la landing de KeepFit" width="100%" /><br/>
-      <b>KeepFit</b><br/>
-      <sub>Suplementos deportivos con pedidos por WhatsApp.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="videos/nextphone.webp" alt="Recorrido de la landing de NextPhone" width="100%" /><br/>
-      <b>NextPhone</b><br/>
-      <sub>Tienda de celulares importados.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="videos/grupo-alcivar.webp" alt="Recorrido de la landing de Grupo Alcivar" width="100%" /><br/>
-      <b>Grupo Alcivar</b><br/>
-      <sub>Ferretería con catálogo por pasillos.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="videos/vega-vegas.webp" alt="Recorrido de la landing de Tecnicentro Vega &amp; Vegas" width="100%" /><br/>
-      <b>Tecnicentro Vega &amp; Vegas</b><br/>
-      <sub>Taller mecánico con simulador de alineación.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="videos/fabricam-jt.webp" alt="Recorrido de la landing de FabricamJT" width="100%" /><br/>
-      <b>FabricamJT</b><br/>
-      <sub>Fábrica de muebles con muestrario de telas.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="videos/heladeria.webp" alt="Recorrido de la landing de una heladería de rollitos" width="100%" /><br/>
-      <b>Heladería de rollitos</b><br/>
-      <sub>Carta con armado de pedido por WhatsApp.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="videos/ariana-avelino.webp" alt="Recorrido de la landing de una consulta de neuropsicología" width="100%" /><br/>
-      <b>Consulta de neuropsicología</b><br/>
-      <sub>Sitio profesional con agenda de citas.</sub>
-    </td>
-    <td width="50%" valign="top"></td>
-  </tr>
-</table>
+#### Fermon Group
+<sub>Constructora de vivienda: la obra contada por etapas con scroll.</sub>
+
+https://github.com/user-attachments/assets/a332e46e-66a8-43d2-9d8e-b2cae3987fe0
+
+#### Óptica Visión Comunitaria
+<sub>Óptica: versión para celular con comparador de lunas.</sub>
+
+https://github.com/user-attachments/assets/617f9db8-27d5-4aeb-9610-370b90e80024
+
+#### KeepFit
+<sub>Suplementos deportivos con pedidos por WhatsApp.</sub>
+
+https://github.com/user-attachments/assets/af8cc7d2-8e75-41c4-bfe4-9f5ffecc91f9
+
+#### NextPhone
+<sub>Tienda de celulares importados.</sub>
+
+https://github.com/user-attachments/assets/482ca0e0-8237-401d-a444-709540b16a52
+
+#### Grupo Alcivar
+<sub>Ferretería con catálogo por pasillos.</sub>
+
+https://github.com/user-attachments/assets/feb2844d-aec2-4d57-89e4-fe6b234023e1
+
+#### Tecnicentro Vega & Vegas
+<sub>Taller mecánico con simulador de alineación.</sub>
+
+https://github.com/user-attachments/assets/b96ddd77-f45d-45f7-a2b6-f3b230dcfe52
+
+#### FabricamJT
+<sub>Fábrica de muebles con muestrario de telas.</sub>
+
+https://github.com/user-attachments/assets/5443039b-73ee-4691-82ea-b2c5fab88a02
+
+#### Heladería de rollitos
+<sub>Carta con armado de pedido por WhatsApp.</sub>
+
+https://github.com/user-attachments/assets/8680ca3d-8288-4217-935d-af7328069609
+
+#### Consulta de neuropsicología
+<sub>Sitio profesional con agenda de citas.</sub>
+
+https://github.com/user-attachments/assets/fd0047c1-ada1-4a4b-81f8-f1600b0e3b11
 
 <br/>
 
